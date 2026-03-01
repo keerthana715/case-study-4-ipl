@@ -1,0 +1,58 @@
+.page-title {
+    text-align: center;
+    margin-top: 30px;
+    color: #0d1b2a;
+}
+
+.player-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.player-card {
+    background: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.player-card:hover {
+    transform: scale(1.05);
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #0d1b2a;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    padding: 8px 12px;
+}
+
+nav a:hover,
+.active {
+    background-color: #6610f2;
+    border-radius: 5px;
+}
+footer {
+    background-color: #0d1b2a;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 40px;
+}

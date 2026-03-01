@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Players - IPLStats</title>
+
+ 
+
+    <!-- Players Page Styles -->
+    <link rel="stylesheet" href="css/players.css">
+</head>
+<body>
+
+<header>
+    <h1>🏏 IPLStats</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="teams.html">Teams</a>
+        <a href="players.html" class="active">Players</a>
+        <a href="matches.html">Matches</a>
+        <a href="points.html">Points Table</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<h2 class="page-title">IPL Players</h2>
+<input type="text" id="searchInput" placeholder="Search Player" onkeyup="searchPlayers()">
+
+<select onchange="filterRole(this.value)">
+    <option value="All">All</option>
+    <option value="Batsman">Batsman</option>
+    <option value="Bowler">Bowler</option>
+</select>
+
+<div class="player-container">
+    
+    <div class="player-card">
+        <h3>Virat Kohli</h3>
+        <p><strong>Team:</strong> RCB</p>
+        <p><strong>Role:</strong> Batsman</p>
+    </div>
+
+    <div class="player-card">
+        <h3>Jasprit Bumrah</h3>
+        <p><strong>Team:</strong> MI</p>
+        <p><strong>Role:</strong> Bowler</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 IPLStats</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
